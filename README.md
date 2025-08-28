@@ -92,7 +92,7 @@ A full-stack AI-powered application that allows users to upload documents and as
 5. **Edit .env file with your credentials**
    ```env
    # Google Generative AI
-   GEMINI_API_KEY=AIzaSyC26tJP0Lbj-HIEjPouBYeUopmXtaDN1lA
+   GEMINI_API_KEY=.....
    
    # AstraDB Configuration
    ASTRA_DB_APPLICATION_TOKEN=AstraCS:your-token-here
@@ -286,10 +286,7 @@ rag-system/
 - `POST /api/chat/stream` - Streaming chat
 - `POST /api/documents/upload` - Upload documents
 - `GET /api/documents` - List documents
-- `DELETE /api/documents/{id}` - Delete document
 - `GET /api/knowledge-base/search` - Search knowledge base
-- `GET /api/knowledge-base/stats` - Get statistics
-- `GET /api/config` - Get configuration
 - `PUT /api/config` - Update configuration
 
 ### Frontend API Routes (Next.js)
